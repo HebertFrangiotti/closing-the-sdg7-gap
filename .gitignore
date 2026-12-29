@@ -1,0 +1,13 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Windows, macOS and OneDrive
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
